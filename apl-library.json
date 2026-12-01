@@ -1,0 +1,20 @@
+{
+  "name": "flake8",
+  "package": "flake8",
+  "version": "1.0.0",
+  "title": "مكتبة flake8 — فحص الكود للغة APL",
+  "description": "فحص الكود. كلمات عربية للغة APL تلف حزمة flake8.",
+  "entry": "flake8_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flake8"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flake8"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flake8"
+}
